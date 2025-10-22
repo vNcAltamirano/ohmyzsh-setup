@@ -1,0 +1,4 @@
+```gitignore
+# Nada crítico para ignorar por ahora, pero útil si agregas cosas luego
+.DS_Store
+*.log
