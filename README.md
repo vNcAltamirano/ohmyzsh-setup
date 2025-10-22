@@ -13,5 +13,5 @@ Funciona en Ubuntu (22.04+). Requiere `apt`.
 > Reemplaza `TU_USUARIO` y `TU_REPO` por los tuyos si hiciste fork.
 
 ```bash
-curl -fsSL https://github.com/vNcAltamirano/ohmyzsh-setup.git | bash
+curl -fsSL https://github.com/vNcAltamirano/ohmyzsh-setup/install_ohmyzsh.sh | bash
 
