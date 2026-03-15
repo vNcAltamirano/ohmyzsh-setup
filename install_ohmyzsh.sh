@@ -76,4 +76,5 @@ echo
 echo "✅ INSTALACIÓN COMPLETA."
 echo "   • Cierra sesión y vuelve a entrar, o ejecuta:  zsh"
 echo "   • Verifica tu shell por defecto con:  echo \$SHELL"
+chsh -s "$(which zsh)"
 
