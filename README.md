@@ -14,4 +14,22 @@ Funciona en Ubuntu (22.04+). Requiere `apt`.
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/vNcAltamirano/ohmyzsh-setup/main/install_ohmyzsh_ok.sh | bash
+```
+---
 
+## 🚀 Instalación de Tipografías nacesarias
+
+# 1. Crea la carpeta de fuentes local y descarga FiraCode Nerd Font
+
+```bash
+mkdir -p ~/.local/share/fonts/FiraCode
+wget -qO /tmp/FiraCode.zip https://github.com/ryanoasis/nerd-fonts/releases/latest/download/FiraCode.zip
+```
+
+# 2. Descomprime y actualiza la caché de fuentes del sistema
+
+```bash
+unzip -o -q /tmp/FiraCode.zip -d ~/.local/share/fonts/FiraCode
+rm /tmp/FiraCode.zip
+fc-cache -fv
+```
