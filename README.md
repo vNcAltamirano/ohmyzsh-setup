@@ -19,14 +19,14 @@ curl -fsSL https://raw.githubusercontent.com/vNcAltamirano/ohmyzsh-setup/main/in
 
 ## 🚀 Instalación de Tipografías nacesarias
 
-# 1. Crea la carpeta de fuentes local y descarga FiraCode Nerd Font
+### 1. Crea la carpeta de fuentes local y descarga FiraCode Nerd Font
 
 ```bash
 mkdir -p ~/.local/share/fonts/FiraCode
 wget -qO /tmp/FiraCode.zip https://github.com/ryanoasis/nerd-fonts/releases/latest/download/FiraCode.zip
 ```
 
-# 2. Descomprime y actualiza la caché de fuentes del sistema
+### 2. Descomprime y actualiza la caché de fuentes del sistema
 
 ```bash
 unzip -o -q /tmp/FiraCode.zip -d ~/.local/share/fonts/FiraCode
